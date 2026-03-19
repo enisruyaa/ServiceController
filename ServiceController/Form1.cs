@@ -122,15 +122,15 @@ namespace ServiceController
             }
             catch (InvalidOperationException ex)
             {
-                MessageBox.Show("Servis işlemi başarısız: " + ex.Message);
+                MessageBox.Show("Service Operation Failed : " + ex.Message);
             }
             catch (System.ComponentModel.Win32Exception ex)
             {
-                MessageBox.Show("Yetki hatası veya servis koruması: " + ex.Message);
+                MessageBox.Show("Error of authorization or service protection : " + ex.Message);
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Genel hata: " + ex.Message);
+                MessageBox.Show("General Eroor : " + ex.Message);
             }
         }
 
@@ -158,15 +158,15 @@ namespace ServiceController
                 }
             catch (InvalidOperationException ex)
             {
-                MessageBox.Show("Servis işlemi başarısız: " + ex.Message);
+                MessageBox.Show("Service Operation Failed : " + ex.Message);
             }
             catch (System.ComponentModel.Win32Exception ex)
             {
-                MessageBox.Show("Yetki hatası veya servis koruması: " + ex.Message);
+                MessageBox.Show("Error of authorization or service protection : " + ex.Message);
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Genel hata: " + ex.Message);
+                MessageBox.Show("General Eroor : " + ex.Message);
             }
         }
 
@@ -194,15 +194,15 @@ namespace ServiceController
             }
             catch (InvalidOperationException ex)
             {
-                MessageBox.Show("Servis işlemi başarısız: " + ex.Message);
+                MessageBox.Show("Service Operation Failed : " + ex.Message);
             }
             catch (System.ComponentModel.Win32Exception ex)
             {
-                MessageBox.Show("Yetki hatası veya servis koruması: " + ex.Message);
+                MessageBox.Show("Error of authorization or service protection : " + ex.Message);
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Genel hata: " + ex.Message);
+                MessageBox.Show("General Eroor : " + ex.Message);
             }
         }
 
